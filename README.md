@@ -89,9 +89,9 @@ Built as part of the Data Analytics, Engineering & Science program at Newton Sch
 
 | File | Description |
 |---|---|
-| [SQL project1](SQL%20project1.sql) | All SQL queries (data quality, engagement, ranking, segmentation) |
-| [SQL Project](SQL_Project_Final.pptx) | Presentation deck with charts and findings |
-| [word sql final](word_sql_final.docx) | Full written report - question, query, and answer for all 23 questions |
+| [SQL project1](https://github.com/saikvss003/Social-Media-Analysis/blob/main/SQL%20project1.sql) | All SQL queries (data quality, engagement, ranking, segmentation) |
+| [SQL Project](https://github.com/saikvss003/Social-Media-Analysis/blob/main/SQL_Project_Final.pptx) | Presentation deck with charts and findings |
+| [word sql final](https://github.com/saikvss003/Social-Media-Analysis/blob/main/word_sql_final.docx) | Full written report - question, query, and answer for all 23 questions |
 
 ---
 
